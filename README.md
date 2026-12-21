@@ -143,6 +143,6 @@ I’m especially interested in roles where I can work on:
 ## Let’s connect
 
 * LinkedIn: [https://www.linkedin.com/in/dmitrii-lobanov](https://www.linkedin.com/in/dmitrii-lobanov)
-* Portfolio: add your portfolio link here
-* Medium: add your Medium link here
-* Email: add your email here, if you want it public
+* Portfolio: [add your portfolio link here](https://dmitriilobanov.com/](https://dmitriilobanov.com/)
+* Medium: [https://medium.com/@dmitriilobanov3](https://medium.com/@dmitriilobanov3)
+* Email: dmitriilobanov3@gmail.com
